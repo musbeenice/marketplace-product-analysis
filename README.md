@@ -69,7 +69,7 @@
 
 #### 3. Определение и визуализация ключевых метрик для отслеживания состояния продукта:
 
-* GMV (Gross Merchendise Value) :
+* GMV (Gross Merchandise Value) :
 * MAU (Monthly Active Users):
 * FPR (First Purchase Rate);
 * Retention Rate;
